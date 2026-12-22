@@ -1,0 +1,5 @@
+# 个人数据不进仓库
+*.json
+seed/
+*.zip
+.DS_Store
